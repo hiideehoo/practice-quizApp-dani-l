@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align:center
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    Who played Jeffrey Lebowski aka The Dude in "The Big Lebowski?"
+    <br>
+    <input type="text" id="name" name="name" placeholder="First, Last">
+    <br>
+    <input type="submit" id="submit" value="Submit">
+    <br>
+    <p id="next2">
+
+    </p>
+
+
+    <script>
+        const button = document.getElementById("submit");
+        button.addEventListener("click", function () {
+            if (document.getElementById("name").value === "Jeff Bridges") {alert("correct!")
+                let next2 = document.createElement('a');
+                next2.setAttribute("href", "./question3.html");
+                next2.textContent = "(next page)"
+                document.getElementById('next2').appendChild(next2)
+            } else {alert("try again")}
+        });
+    </script>
+</body>
+</html>

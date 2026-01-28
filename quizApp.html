@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align:center
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <fieldset style="width:400px; display:inline-block">
+        <legend>How many stars are on the Star Spangled Banner?</legend>
+        <label for="48">
+            <input type="radio" id="48" name="rating" value="48">
+            48
+        </label>
+        <label for="50">
+            <input type="radio" id="50" name="rating" value="50">
+            50
+        </label>
+        <label for="51">
+            <input type="radio" id="51" name="rating" value="51">
+            51
+        </label>
+        <label for="52">
+            <input type="radio" id="52" name="rating" value="52">
+            52
+        </label>
+    </fieldset>
+    <br>
+    <input type="submit" id="submit" value="Submit">
+    <br>
+    <p id="next1">
+
+    </p>
+
+
+    <script>
+        const button = document.getElementById("submit");
+        button.addEventListener("click", function () {
+            if (document.getElementById("50").checked === true) {alert("correct!")
+                let next1 = document.createElement('a');
+                next1.setAttribute("href", "./question2.html");
+                next1.textContent = "(next page)"
+                document.getElementById('next1').appendChild(next1)
+            } else {alert("try again")}
+        });
+    </script>
+</body>
+</html>
